@@ -1,0 +1,204 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Jeshiko%20J&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20Cloud%20%26%20DevOps%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Jeshiko+%F0%9F%91%8B;Full-Stack+Dev+%7C+Python+%2B+Django+%7C+MongoDB;Cloud+%26+DevOps+Explorer+%7C+AWS+%2B+CI%2FCD;Building+scalable+apps%2C+one+commit+at+a+time)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+
+```python
+class Jeshiko:
+    name         = "Jeshiko J"
+    location     = "Kanyakumari, Tamil Nadu 🌊"
+    degree       = "B.E. Computer Science Engineering"
+    college      = "Bethlahem Institute of Engineering"
+
+    stack        = ["Python", "Django", "JavaScript",
+                    "HTML5", "CSS3", "MongoDB", "REST APIs"]
+
+    cloud_devops = ["AWS EC2", "AWS S3", "CI/CD Pipelines",
+                    "Infrastructure as Code", "Git", "GitHub"]
+
+    currently_learning = ["AWS Cloud Practitioner",
+                          "DevOps Automation",
+                          "Scalable Architecture"]
+
+    fun_fact     = "I debug with coffee ☕ and fix with chai 🍵"
+
+    def motto(self):
+        return "Ship fast. Learn faster. Build things that matter."
+```
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Web & Frameworks**
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
+![S3](https://img.shields.io/badge/S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Databases & Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/JeshikoJ">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=JeshikoJ&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+</a>
+<a href="https://github.com/JeshikoJ">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JeshikoJ&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+</a>
+
+</div>
+
+---
+
+## 🔥 Streak
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=JeshikoJ&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+
+[![Jeshiko's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JeshikoJ&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/JeshikoJ)
+
+</div>
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=JeshikoJ&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 💼 Work Experience
+
+<details>
+<summary>🏢 <strong>Software Development Intern — Crescent Infotech</strong></summary>
+
+> `Python` `Machine Learning` `Data Processing` `Full-Stack` `Agile`
+
+- Developed **3+ intelligent software prototypes** using machine learning and data processing concepts, cutting manual data handling time by ~**30%**
+- Completed **end-to-end software development workflows** across **2 project cycles**, improving delivery speed and code quality
+- Collaborated within a **team of 5 developers** to build and test data-driven solutions, deepening Python programming and analytical skills
+
+</details>
+
+<details>
+<summary>🏭 <strong>Industrial Visit Participant — Srishti Campus</strong></summary>
+
+> `DevOps` `Agile` `Cloud Infrastructure` `CI/CD` `Enterprise Software`
+
+- Observed agile project management workflows across **4+ enterprise software teams**, gaining real-world insight into DevOps and deployment practices
+- Identified **3 key personal skill development areas** in cloud infrastructure and CI/CD automation based on enterprise technology exposure
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| Project | Stack | Highlights |
+|---------|-------|------------|
+| [🛒 E-Commerce Web App](https://github.com/JeshikoJ) | Django · MongoDB · JS · HTML · CSS | **5+ core modules** (cart, auth, listings) · **10+ responsive UI pages** · **3 data models** (products, orders, users) · MVC architecture |
+
+</div>
+
+---
+
+## 🎖️ Achievements & Certifications
+
+<div align="center">
+
+| 🏅 | Achievement | Details |
+|----|-------------|---------|
+| 📜 | **Web Development** | Certified — NOVI TECH |
+| 🐍 | **Data Science using Python** | Certified — VEI |
+| 🖥️ | **Python Full Stack** | Certified — E-MAX |
+| 🎨 | **Interaction Design & Prototyping** | Certified — FEATHER |
+| ☁️ | **Cloud DevOps** | Certified — SLA |
+
+</div>
+
+---
+
+## 🎓 Education
+
+<div align="center">
+
+| Degree | Institution | Location | Focus |
+|--------|-------------|----------|-------|
+| B.E. Computer Science & Engineering | Bethlahem Institute of Engineering | Kanyakumari, Tamil Nadu | Full-Stack · Cloud Computing |
+
+</div>
+
+---
+
+## 🧱 Currently Learning
+
+```
+🧱 AWS Cloud  →  EC2, S3, IAM, VPC, CloudFormation
+⚙️  DevOps     →  CI/CD Pipelines, Docker, GitHub Actions
+🏗️  Architecture →  Scalable Design Patterns, Microservices
+🐍 Python     →  Advanced Django, DRF, Async Programming
+```
+---
+
+## 📬 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-JeshikoJ-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/JeshikoJ)
+[![Email](https://img.shields.io/badge/Email-jeshikochandran@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jeshikochandran@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-JeshikoJ-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JeshikoJ)
+
+![Profile Views](https://komarev.com/ghpvc/?username=JeshikoJ&color=70a5fd&style=flat-square&label=Profile+Views)
+
+</div>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
